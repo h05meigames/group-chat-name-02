@@ -31,7 +31,7 @@
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const ENTRY = "Don't Text the Judge";
+const ENTRY = "Don't Text the Judge, He's in the Chat";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY + "\n", "utf8");
